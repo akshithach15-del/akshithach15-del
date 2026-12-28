@@ -1,16 +1,35 @@
-## Hi there 👋
+# Hi there! 👋 I'm Akshitha Chanagonda
 
-<!--
-**akshithach15-del/akshithach15-del** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BTech CSE | Artificial Intelligence & Machine Learning Student
 
-Here are some ideas to get you started:
+## 👩‍💻 About Me
+- Currently pursuing my 3rd year of BTech.
+- Interested in Artificial Intelligence and Machine Learning.
+- Learning Python and Software Development.
+- Building practical projects to improve my technical skills.
+- Exploring technical internship opportunities.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Technical Skills
+- Python
+- HTML
+- CSS
+- JavaScript
+- Machine Learning (Learning)
+
+## 🚀 My Projects
+- Student Leave Request Portal
+- Personal Portfolio Website
+- AI Interview Guide
+
+## 🎯 Current Goals
+- Improve my Python programming skills.
+- Learn Machine Learning.
+- Build real-world projects.
+- Improve problem-solving skills.
+
+## 🤝 Connect With Me
+- LinkedIn: Add your LinkedIn URL
+- Portfolio: Add your portfolio URL
+
+---
+⭐ Thank you for visiting my profile!
